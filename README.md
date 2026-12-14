@@ -9,9 +9,6 @@ Building fast, deterministic, zero-bloat native software in **Rust** and **C++**
 
 ### Featured Project
 
-| Project | Description | Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **Doom Console Edition** | Classic DOOM-inspired 3D/raycasting rendering right in the terminal | `C++` / `Terminal` | [HiTube1/Doom-console-edition](https://github.com/HiTube1/Doom-console-edition) |
 
 ### Core Stack & Architecture
 
